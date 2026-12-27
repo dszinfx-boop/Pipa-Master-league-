@@ -1,0 +1,23 @@
+PIPA MASTER LEAGUE — SERVIDOR MULTIPLAYER
+
+O que está incluído:
+- index.html: jogo com conexão WebSocket no mesmo endereço do servidor.
+- server.js: servidor HTTP + multiplayer em tempo real.
+- package.json: dependência e comando de inicialização.
+
+TESTAR NO COMPUTADOR:
+1. Instale Node.js 18 ou superior.
+2. Abra um terminal nesta pasta.
+3. Execute: npm install
+4. Execute: npm start
+5. Abra http://localhost:3000
+6. Para testar duas pessoas na mesma rede, abra o endereço local do computador nos dois aparelhos.
+
+PUBLICAR NA INTERNET:
+Publique esta pasta em uma hospedagem que aceite aplicações Node.js e WebSocket (por exemplo, Render ou Railway). O comando de inicialização é `npm start`. A hospedagem deve fornecer HTTPS/WSS e manter o processo Node ativo. Depois, todos entram pelo mesmo endereço público.
+
+LIMITAÇÕES IMPORTANTES:
+- O servidor transmite posição e aparência básica dos jogadores no mesmo mapa.
+- Ainda não sincroniza pipas, linhas, colisões, cortes, dinheiro ou inventário entre jogadores.
+- A sala não tem login nem verificação de posse do jogo; qualquer pessoa com o endereço público pode tentar conectar. Não compartilhe o endereço se quiser restringir o acesso.
+- O servidor não está publicado automaticamente: é necessário criar e configurar uma hospedagem com sua própria conta.
